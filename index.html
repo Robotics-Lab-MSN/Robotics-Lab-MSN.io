@@ -7,7 +7,7 @@
   The lab's front page: the big opening statement and a directory of
   what the lab offers. Praj asked (Nov 1, 2026) for every top-bar link
   to open its own page, so the content sections live on their own
-  pages now: about.html (with the facilities section), courses.html,
+  pages now: courses.html,
   people.html, projects.html, partners.html, media.html, alumni.html
   and visit.html.
 
@@ -39,10 +39,11 @@
 
   <!-- The one stylesheet that paints every page of this site. -->
   <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/svg+xml" href="images/logo/ras-robot-logo.svg">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/night.css">
 </head>
 
-<body>
+<body class="home-page">
 
   <!--
     THE TOP BAR.
@@ -50,74 +51,11 @@
     The hamburger button only appears on narrow (phone) screens;
     js/main.js opens and closes the menu when it is tapped.
   -->
+  <div class="university-strip"><div class="asu-identity"><a class="asu-logo-link" href="https://www.asu.edu" title="Arizona State University"><img src="assets/shared/asu-logo-vertical.png" alt="Arizona State University" width="303" height="234"></a><a class="asu-unit-link" href="https://msn.engineering.asu.edu/" title="School of Manufacturing Systems and Networks at ASU"><span class="asu-unit-college">Ira A. Fulton Schools of Engineering</span><span class="asu-unit-school">School of Manufacturing Systems and Networks</span></a></div><button class="theme-toggle" type="button" aria-label="Switch color theme">Change theme</button></div>
   <header class="topbar">
     <nav class="topbar-inner">
       <a class="brand" href="#top">
-        <svg class="brand-logo" role="img" aria-label="Robotics Systems Instructional Lab robot logo" style="width:38px;height:38px;display:inline-block;vertical-align:middle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
-  <style>
-    .frame { opacity: 0; animation: ras-stopmotion 2.8s linear infinite; }
-    .f1 { animation-delay: 0s; } .f2 { animation-delay: 0.7s; }
-    .f3 { animation-delay: 1.4s; } .f4 { animation-delay: 2.1s; }
-    @keyframes ras-stopmotion { 0% { opacity: 1; } 24.9% { opacity: 1; } 25% { opacity: 0; } 100% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .frame { animation: none; } .f1 { opacity: 1; } }
-  </style>
-       Metallic face + gold antenna carried over unchanged. -->
-       (outlines, pupils, one-eye-smaller expression, smile, antenna).
-       Palette stays the site's: maroon family + gold + paper + ink. -->
-  <defs>
-      <linearGradient id="faceMetal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0"    stop-color="#d4658a"/>
-      <stop offset="0.28" stop-color="#a52c52"/>
-      <stop offset="0.5"  stop-color="#7e1838"/>
-      <stop offset="0.62" stop-color="#8c1d40"/>
-      <stop offset="1"    stop-color="#571028"/>
-    </linearGradient>
-    <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0"   stop-color="#ffe79a"/>
-      <stop offset="0.5" stop-color="#ffc627"/>
-      <stop offset="1"   stop-color="#c89100"/>
-    </linearGradient>
-    <linearGradient id="stalkMetal" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#a52c52"/>
-      <stop offset="0.5" stop-color="#6f1732"/>
-      <stop offset="1" stop-color="#a52c52"/>
-    </linearGradient>
-  </defs>
-  <line x1="48" y1="19" x2="48" y2="8" stroke="#6f1732" stroke-width="7" stroke-linecap="round"/>
-  <line x1="48" y1="19" x2="48" y2="8" stroke="url(#stalkMetal)" stroke-width="3.5" stroke-linecap="round"/>
-  <circle cx="48" cy="6.5" r="5.5" fill="url(#goldMetal)" stroke="#6f1732" stroke-width="2"/>
-  <rect x="14" y="18" width="68" height="62" rx="16" ry="16" fill="url(#faceMetal)" stroke="#4a0d20" stroke-width="3"/>
-  <path d="M 22 26 Q 48 18 74 26 Q 48 33 22 26 Z" fill="#ffffff" opacity="0.18"/>
-      <path d="M 31 58 Q 48 80 65 58 Q 48 68 31 58 Z" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-  <g class="frame f1">
-      <ellipse cx="36" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="33" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="31.4" cy="46.2" r="1.5" fill="#ffffff"/>
-      <ellipse cx="60" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="57" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="55.4" cy="46.2" r="1.5" fill="#ffffff"/>
-  </g>
-  <g class="frame f2">
-      <ellipse cx="36" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="39" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="37.4" cy="46.2" r="1.5" fill="#ffffff"/>
-      <ellipse cx="60" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="63" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="61.4" cy="46.2" r="1.5" fill="#ffffff"/>
-  </g>
-  <g class="frame f3">
-      <path d="M 29 44 Q 36 52 43 44" fill="none" stroke="#faf7f2" stroke-width="3.5" stroke-linecap="round"/>
-      <path d="M 53 44 Q 60 52 67 44" fill="none" stroke="#faf7f2" stroke-width="3.5" stroke-linecap="round"/>
-  </g>
-  <g class="frame f4">
-      <ellipse cx="36" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="36" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="34.4" cy="46.2" r="1.5" fill="#ffffff"/>
-      <ellipse cx="60" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="60" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="58.4" cy="46.2" r="1.5" fill="#ffffff"/>
-  </g>
-</svg>
+        
  Robotics Systems Instructional Lab
       </a>
       <button id="menu-button" class="menu-button" aria-label="Menu" aria-expanded="false">
@@ -126,14 +64,16 @@
           <span class="menu-button-line"></span>
         </button>
         <ul class="nav-links" id="nav-links">
-          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#about">About</a></li>
           <li><a href="index.html#facilities">Facilities</a></li>
           <li><a href="courses.html">Courses</a></li>
           <li><a href="labs.html">Labs</a></li>
+          <li><a href="learning-library.html">Learning Library</a></li>
           <li><a href="people.html">People</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="partners.html">Partners</a></li>
           <li><a href="media.html">Media</a></li>
+          <li><a href="blog.html">Blog</a></li>
           <li><a href="alumni.html">Alumni</a></li>
           <li><a class="nav-cta" href="visit.html">Visit</a></li>
         </ul>
@@ -146,83 +86,16 @@
       THE HERO: the opening statement of the site.
       Keep it factual - this is the first thing a visitor reads.
     -->
-    <section class="hero" id="hero">
-      <!--
-        ROTATING PLACE PHOTOS (scaffold, waiting for Praj's pictures).
-        This empty div is where large background photographs of the lab
-        will fade from one to the next, like a company landing page.
-        js/main.js fills it from the HERO_PHOTOS list; while that list
-        is empty the hero keeps its plain blueprint-grid look and this
-        div stays invisible. Photos go in images/hero/ when supplied.
-      -->
-      <div class="hero-bg" id="hero-bg" aria-hidden="true"></div>
-      <div class="hero-inner">
-        <p class="hero-eyebrow">School of Manufacturing Systems and Networks &middot; Arizona State University</p>
-        <h1 class="hero-title">Robotics Systems Instructional Lab</h1>
-        <p class="hero-lede">
-          An instructional laboratory for robotics and automation in Room 231 of
-          ISTB 12 on ASU's Polytechnic campus, supporting the Robotics and
-          Autonomous Systems program with industrial robot arms, programmable
-          logic controllers, and simulation-based instruction.
-        </p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#facilities">Explore the facilities</a>
-          <a class="button button-ghost" href="labs.html">Instructional labs</a>
-        </div>
-      </div>
+    <section class="home-intro" aria-labelledby="mission">
+      <div class="intro-copy"><p class="section-eyebrow">Arizona State University / Polytechnic campus</p><h1 id="mission">Innovation<br>starts <span>here.</span></h1><div class="intro-detail"><p class="intro-mission">Turn ideas into working robotic systems through hands-on learning, careful testing and shared knowledge.</p><a class="button button-primary" href="learning-library.html">Start learning <span aria-hidden="true">↗</span></a></div></div>
+      <figure class="intro-visual"><img class="intro-photo" src="assets/index/hero/hero-fanuc-arms-team.jpg" alt="Students working together with industrial robot arms in the lab"><figcaption><span>Robotics in practice</span><span>ISTB 12 / Room 231</span></figcaption></figure>
+      <div class="intro-foot"><p>An instructional laboratory for robotics and automation on ASU's Polytechnic campus, supporting the Robotics and Autonomous Systems program with industrial robot arms, programmable logic controllers, and simulation-based instruction.</p><p class="ranking-note"><strong>A place to put ideas to work.</strong> Arizona State University is No. 1 in U.S. News &amp; World Report's 2027 Most Innovative Schools ranking. <a href="https://news.asu.edu/20260921-university-news-asu-no-1-innovation-12th-year">Read ASU's announcement <span aria-hidden="true">↗</span></a></p></div>
     </section>
-
-    <section class="section" id="offers">
+    <section class="route-panel" aria-labelledby="explore-title"><div class="section-inner"><p class="section-eyebrow">Explore the lab</p><h2 id="explore-title">From first principles to physical systems.</h2><div class="route-grid"><a href="learning-library.html"><span>01 / Learn</span><strong>Follow a learning path</strong><p>Requirements, ordered guides and supplied resources.</p></a><a href="labs/planar-arm-self-study.html"><span>02 / Try</span><strong>Start a self-study exercise</strong><p>Explore a two-link arm in your browser. No robot required.</p></a><a href="projects.html"><span>03 / Discover</span><strong>Explore student projects</strong><p>See the lab's robotics and automation work.</p></a></div></div></section>
+    <!-- ABOUT: the lab introduction, shown first on the landing page. -->
+    <section class="section" aria-label="About the lab">
       <div class="section-inner">
-        <p class="section-eyebrow">What the lab offers</p>
-        <h2 class="section-title">What the lab offers</h2>
-        <p class="section-text">
-          The lab is a teaching space first: everything in it exists so
-          students can learn robotics and manufacturing by doing.
-        </p>
-        <img class="section-photo" src="images/pages/lab-floor-group.jpg" alt="Five students posing with a quadruped robot on the lab floor, robot cells behind them">
-        <p class="photo-caption">On the lab floor: students with a quadruped robot in front of the robot cells.</p>
-
-        <div class="card-grid">
-          <article class="card">
-            <p class="card-tag">Learn</p>
-            
-            <img class="card-photo" src="images/pages/card-courses.jpg" alt="An instructor guiding a student at a PLC training panel in the lab"><h3 class="card-title">Courses and training</h3>
-            <p class="card-text">Graduate coursework in robotic systems and hands-on automation training for industry, taught in the lab.</p>
-            <p class="card-link"><a href="courses.html">Courses and training &rarr;</a></p>
-          </article>
-
-          <article class="card">
-            <p class="card-tag">Build</p>
-            
-            <img class="card-photo" src="images/pages/card-facilities.jpg" alt="Wide view of an industrial robot cell in the lab"><h3 class="card-title">Facilities and equipment</h3>
-            <p class="card-text">Industrial and collaborative robot arms, PLC workbenches, 3D printing, CNC machining, and simulation workstations.</p>
-            <p class="card-link"><a href="#facilities">See the facilities &rarr;</a></p>
-          </article>
-
-          <article class="card">
-            <p class="card-tag">Guides</p>
-            
-            <img class="card-photo" src="images/pages/card-guides.jpg" alt="A student working at a computer workstation in the lab"><h3 class="card-title">Instructional lab guides</h3>
-            <p class="card-text">Complete, step-by-step laboratory guides - simulation, articulated robots, and industrial automation.</p>
-            <p class="card-link"><a href="labs.html">Open the lab guides &rarr;</a></p>
-          </article>
-
-          <article class="card">
-            <p class="card-tag">Research</p>
-            
-            <img class="card-photo" src="images/pages/card-projects.jpg" alt="A student using a robot teach pendant at an automation workbench"><h3 class="card-title">Projects and research</h3>
-            <p class="card-text">Course projects and PhD research built on the lab's robots, PLCs, and simulation platforms.</p>
-            <p class="card-link"><a href="projects.html">See the projects &rarr;</a></p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-
-      <section class="section" aria-label="About and facilities">
-      <div class="section-inner">
-      <h2 class="section-title" id="about">About the lab</h2>
+<div class="about-editorial"><div>      <h2 class="section-title" id="about">About the lab</h2>
         <p class="section-text">
           The Robotics Systems Instructional Lab is a teaching laboratory in the
           School of Manufacturing Systems and Networks, part of the Ira A. Fulton
@@ -238,45 +111,100 @@
           Robotics and Autonomous Systems degree programs.
         </p>
 
-        <!--
+</div><figure>        <img class="section-photo" src="assets/index/about-quadruped.jpg" alt="A quadruped robot walking across the lab floor">
+        <p class="photo-caption">Robots at work in the lab.</p>
+</figure></div><div class="leadership-editorial">        <!--
           LEADERSHIP. The lab's instruction and facilities are built
-          through the leadership of Prof. Sangram Redkar - see the
+          through the leadership of Dr. Sangram Redkar - see the
           People page for his full profile.
         -->
         <h3 class="card-title" style="margin-top: 2rem;">Lab leadership</h3>
         <p class="section-text">
           The lab's work is supported and built through the leadership of
-          <a href="https://search.asu.edu/profile/1114748">Prof. Sangram Redkar</a>,
+          <a href="https://search.asu.edu/profile/1114748">Dr. Sangram Redkar</a>,
           Professor and Associate Director in the School of Manufacturing
           Systems and Networks. Under his direction, his research group and
           teaching team developed the lab's robot cells, PLC workbenches,
           and the guided laboratory series published on this site.
         </p>
-        <img class="leader-photo" src="images/people/sangram-redkar.jpg" alt="Portrait of Prof. Sangram Redkar">
-        <p class="photo-caption">Prof. Sangram Redkar, the lab's faculty lead.</p>
+        <img class="leader-photo" src="assets/index/sangram-redkar.jpg" alt="Portrait of Dr. Sangram Redkar">
+        <p class="photo-caption">Dr. Sangram Redkar, the lab's faculty lead.</p>
 
-        <img class="section-photo" src="images/pages/about-quadruped.jpg" alt="A quadruped robot walking across the lab floor">
-        <p class="photo-caption">Robots at work in the lab.</p>
+</div>
+      </div>
+    </section>
+
+    <section class="section" id="offers">
+      <div class="section-inner">
+        <p class="section-eyebrow">What the lab offers</p>
+        <h2 class="section-title">What the lab offers</h2>
+        <p class="section-text">
+          The lab is a teaching space first: everything in it exists so
+          students can learn robotics and manufacturing by doing.
+        </p>
+        <img class="section-photo" src="assets/index/lab-floor-group.jpg" alt="Five students posing with a quadruped robot on the lab floor, robot cells behind them">
+        <p class="photo-caption">On the lab floor: students with a quadruped robot in front of the robot cells.</p>
+
+        <div class="card-grid">
+          <article class="card">
+            <p class="card-tag">Learn</p>
+            
+            <img class="card-photo" src="assets/index/card-courses.jpg" alt="An instructor guiding a student at a PLC training panel in the lab"><h3 class="card-title">Courses and training</h3>
+            <p class="card-text">Graduate coursework in robotic systems and hands-on automation training for industry, taught in the lab.</p>
+            <p class="card-link"><a href="courses.html">Courses and training &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Build</p>
+            
+            <img class="card-photo" src="assets/index/card-facilities.jpg" alt="Wide view of an industrial robot cell in the lab"><h3 class="card-title">Facilities and equipment</h3>
+            <p class="card-text">Industrial and collaborative robot arms, PLC workbenches, 3D printing, CNC machining, and simulation workstations.</p>
+            <p class="card-link"><a href="#facilities">See the facilities &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Guides</p>
+            
+            <img class="card-photo" src="assets/index/students-guides-laptop.jpg" alt="Two students studying at a laptop with notebooks on a lab table"><h3 class="card-title">Instructional lab guides</h3>
+            <p class="card-text">Complete, step-by-step laboratory guides - simulation, articulated robots, and industrial automation.</p>
+            <p class="card-link"><a href="labs.html">Open the lab guides &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Research</p>
+            
+            <img class="card-photo" src="assets/index/students-equipment-rack.jpg" alt="Two students working at an equipment rack in the lab"><h3 class="card-title">Projects and research</h3>
+            <p class="card-text">Course projects and PhD research built on the lab's robots, PLCs, and simulation platforms.</p>
+            <p class="card-link"><a href="projects.html">See the projects &rarr;</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Teaching in the lab, and facilities and equipment. -->
+    <section class="section" aria-label="Teaching and facilities">
+      <div class="section-inner">
 
       <!-- The teaching that happens in the lab (moved from the home page). -->
 
         <h2 class="section-title">Teaching in the lab</h2>
         <p class="section-text">
           The lab's instruction is led by
-          <a href="https://search.asu.edu/profile/1114748">Prof. Sangram Redkar</a>,
+          <a href="https://search.asu.edu/profile/1114748">Dr. Sangram Redkar</a>,
           Professor and Associate Director in the School of Manufacturing
           Systems and Networks, whose work spans robotics, dynamics and
           control systems.
         </p>
 
-        <img class="section-photo" src="images/pages/teaching.jpg" alt="An instructor guiding a student at a PLC training panel in the lab">
+        <img class="section-photo" src="assets/index/teaching.jpg" alt="An instructor guiding a student at a PLC training panel in the lab">
         <p class="photo-caption">Teaching in the lab.</p>
 
         <div class="card-grid">
           <article class="card">
             <p class="card-tag">Course</p>
             
-            <img class="card-photo" src="images/pages/about-ras545.jpg" alt="A student wiring equipment beneath an industrial robot arm in the lab"><h3 class="card-title">RAS 545 - Robotic Systems I</h3>
+            <img class="card-photo" src="assets/index/about-ras545.jpg" alt="A student wiring equipment beneath an industrial robot arm in the lab"><h3 class="card-title">RAS 545 - Robotic Systems I</h3>
             <p class="card-text">
               Graduate coursework in robotic systems, with guided laboratories that
               move from simulation in NVIDIA Isaac Sim to real robot hardware.
@@ -287,7 +215,7 @@
           <article class="card">
             <p class="card-tag">More</p>
             
-            <img class="card-photo" src="images/pages/about-courses.jpg" alt="A student working at a PLC training panel in the lab"><h3 class="card-title">Courses and training</h3>
+            <img class="card-photo" src="assets/index/about-courses.jpg" alt="A student working at a PLC training panel in the lab"><h3 class="card-title">Courses and training</h3>
             <p class="card-text">
               The full picture: what is taught in the lab, industry training,
               and related RAS and manufacturing courses.
@@ -317,7 +245,7 @@
         <div class="card-grid">
           <article class="card">
             <p class="card-tag">Industrial robots</p>
-            <img class="card-photo" src="images/equipment/fanuc-cells.jpg" alt="Yellow FANUC industrial robot arms inside caged cells in the lab">
+            <img class="card-photo" src="assets/index/home-fanuc-student.jpg" alt="A student pointing at a yellow FANUC ER-4iA robot arm in the lab">
             <h3 class="card-title">FANUC robot arms</h3>
             <p class="card-text">Industrial robot arms of the kind widely used on production lines, including the FANUC ER-4iA.</p>
             <p class="card-link"><a href="equipment/fanuc-robot-arms.html">About the FANUC arms &rarr;</a></p>
@@ -326,7 +254,7 @@
           <article class="card">
             <p class="card-tag">Collaborative robots</p>
             
-            <img class="card-photo" src="images/equipment/ur-cobot-hand-guiding.jpg" alt="Two students hand-guiding a Universal Robots cobot arm in the lab"><h3 class="card-title">Universal Robots cobots</h3>
+            <img class="card-photo" src="assets/index/ur-cobot-hand-guiding.jpg" alt="Two students hand-guiding a Universal Robots cobot arm in the lab"><h3 class="card-title">Universal Robots cobots</h3>
             <p class="card-text">Universal Robots collaborative robot arms ("cobots").</p>
             <p class="card-link"><a href="equipment/universal-robots-ur5.html">About Universal Robots cobots &rarr;</a></p>
           </article>
@@ -334,7 +262,7 @@
           <article class="card">
             <p class="card-tag">Collaborative robots</p>
             
-            <img class="card-photo" src="images/equipment/lab-scene-105.jpg" alt="A student working at an automation workbench in the lab">
+            <img class="card-photo" src="assets/index/student-at-automation-workbench.jpg" alt="A student working at an automation workbench in the lab">
             <p class="photo-caption" style="font-size:0.8rem">General lab photo - the named equipment is not pictured.</p><h3 class="card-title">JAKA cobots</h3>
             <p class="card-text">Lightweight collaborative arms used for pick-and-place and assembly exercises.</p>
             <p class="card-link"><a href="equipment/jaka-cobots.html">About the JAKA cobots &rarr;</a></p>
@@ -343,14 +271,14 @@
           <article class="card">
             <p class="card-tag">Desktop robots</p>
             
-            <img class="card-photo" src="images/equipment/dobot-magician-lite-blocks.jpg" alt="A Dobot Magician Lite desktop robot arm on a work mat with colored blocks, laptops nearby"><h3 class="card-title">Dobot arms</h3>
+            <img class="card-photo" src="assets/index/dobot-magician-lite-blocks.jpg" alt="A Dobot Magician Lite desktop robot arm on a work mat with colored blocks, laptops nearby"><h3 class="card-title">Dobot arms</h3>
             <p class="card-text">Compact desktop robot arms used for introductory programming instruction.</p>
             <p class="card-link"><a href="equipment/dobot-arms.html">About the Dobot arms &rarr;</a></p>
           </article>
 
           <article class="card">
             <p class="card-tag">Industrial automation</p>
-            <img class="card-photo" src="images/equipment/plc-trainer.jpg" alt="A PLC training panel with input and output switches and indicator lights">
+            <img class="card-photo" src="assets/index/plc-trainer.jpg" alt="A PLC training panel with input and output switches and indicator lights">
             <h3 class="card-title">Allen-Bradley PLCs</h3>
             <p class="card-text">Programmable logic controllers - the industrial computers that run automated machinery.</p>
             <p class="card-link"><a href="equipment/allen-bradley-plcs.html">About the PLCs &rarr;</a></p>
@@ -359,8 +287,8 @@
           <article class="card">
             <p class="card-tag">Additive manufacturing</p>
             
-            <img class="card-photo" src="images/equipment/lab-scene-28.jpg" alt="Industrial robot cells in the lab">
-            <p class="photo-caption" style="font-size:0.8rem">General lab photo - the named equipment is not pictured.</p><h3 class="card-title">3D printing</h3>
+            <img class="card-photo" src="assets/index/students-3d-print-part.jpg" alt="Two students examining a 3D-printed lattice part in the lab">
+            <h3 class="card-title">3D printing</h3>
             <p class="card-text">Bambu X1 Carbon, large industrial, and resin printers - building parts layer by layer for prototypes, fixtures, and research.</p>
             <p class="card-link"><a href="equipment/3d-printing-additive.html">About 3D printing &rarr;</a></p>
           </article>
@@ -368,8 +296,8 @@
           <article class="card">
             <p class="card-tag">Subtractive manufacturing</p>
             
-            <img class="card-photo" src="images/pages/card-facilities.jpg" alt="An industrial robot cell in the lab">
-            <p class="photo-caption" style="font-size:0.8rem">General lab photo - the named equipment is not pictured.</p><h3 class="card-title">CNC machining</h3>
+            <img class="card-photo" src="assets/index/machine-tool-tending.jpg" alt="A student opening the door of an enclosed machine tool while another holds a handheld control pendant">
+            <p class="photo-caption" style="font-size:0.8rem">Machine-tool photo - CNC identity not yet confirmed.</p><h3 class="card-title">CNC machining</h3>
             <p class="card-text">Computer-controlled machining up to 5 axes, with robots tending the machine tools.</p>
             <p class="card-link"><a href="equipment/cnc-machining.html">About CNC machining &rarr;</a></p>
           </article>
@@ -377,7 +305,7 @@
           <article class="card">
             <p class="card-tag">Simulation</p>
             
-            <img class="card-photo" src="images/equipment/isaac-vr-station.jpg" alt="A student using a VR simulation station in the lab"><h3 class="card-title">NVIDIA Isaac Sim workstations</h3>
+            <img class="card-photo" src="assets/index/isaac-vr-station.jpg" alt="A student using a VR simulation station in the lab"><h3 class="card-title">NVIDIA Isaac Sim workstations</h3>
             <p class="card-text">Physics-based robot simulation used for the lab's guided instructional laboratories.</p>
             <p class="card-link"><a href="equipment/isaac-sim-workstations.html">About the sim workstations &rarr;</a></p>
           </article>
@@ -386,13 +314,15 @@
       </section>
 
   </main>
+  <script src="js/section-nav.js"></script>
+
 
 <!--
     THE FOOTER: the small print at the bottom of every page.
     js/main.js writes the current year into the span with id="year".
   -->
   <footer class="footer">
-    <div class="footer-inner">
+    <div class="footer-inner"><div class="asu-footer-brand"><a href="https://engineering.asu.edu/" title="Ira A. Fulton Schools of Engineering at ASU"><img src="assets/shared/asu-fulton-endorsed-white.png" alt="Ira A. Fulton Schools of Engineering, Arizona State University" width="900" height="298"></a><p>Robotics Systems Instructional Lab &middot; School of Manufacturing Systems and Networks &middot; <a href="https://msn.engineering.asu.edu/">msn.engineering.asu.edu</a> &middot; <a href="https://www.asu.edu">asu.edu</a></p></div>
       <p>Robotics Systems Instructional Lab - Arizona State University</p>
       <p class="footer-small">School of Manufacturing Systems and Networks, Ira A. Fulton Schools of Engineering &middot; <span id="year">2026</span></p>
 <p class="footer-small">&copy; 2026 Robotics Systems Instructional Lab</p>

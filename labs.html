@@ -18,79 +18,17 @@
   <title>Instructional Labs - RAS Lab, ASU</title>
   <meta name="description" content="The instructional laboratory guides of the Robotics Systems Instructional Lab at ASU: NVIDIA Isaac Sim, articulated robots, and industrial automation.">
   <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/svg+xml" href="images/logo/ras-robot-logo.svg">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/night.css">
 </head>
 
 <body>
   <!-- Same top bar as every page. -->
+  <div class="university-strip"><div class="asu-identity"><a class="asu-logo-link" href="https://www.asu.edu" title="Arizona State University"><img src="assets/shared/asu-logo-vertical.png" alt="Arizona State University" width="303" height="234"></a><a class="asu-unit-link" href="https://msn.engineering.asu.edu/" title="School of Manufacturing Systems and Networks at ASU"><span class="asu-unit-college">Ira A. Fulton Schools of Engineering</span><span class="asu-unit-school">School of Manufacturing Systems and Networks</span></a></div><button class="theme-toggle" type="button" aria-label="Switch color theme">Change theme</button></div>
   <header class="topbar">
     <nav class="topbar-inner">
       <a class="brand" href="index.html">
-        <svg class="brand-logo" role="img" aria-label="Robotics Systems Instructional Lab robot logo" style="width:38px;height:38px;display:inline-block;vertical-align:middle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
-  <style>
-    .frame { opacity: 0; animation: ras-stopmotion 2.8s linear infinite; }
-    .f1 { animation-delay: 0s; } .f2 { animation-delay: 0.7s; }
-    .f3 { animation-delay: 1.4s; } .f4 { animation-delay: 2.1s; }
-    @keyframes ras-stopmotion { 0% { opacity: 1; } 24.9% { opacity: 1; } 25% { opacity: 0; } 100% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .frame { animation: none; } .f1 { opacity: 1; } }
-  </style>
-       Metallic face + gold antenna carried over unchanged. -->
-       (outlines, pupils, one-eye-smaller expression, smile, antenna).
-       Palette stays the site's: maroon family + gold + paper + ink. -->
-  <defs>
-      <linearGradient id="faceMetal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0"    stop-color="#d4658a"/>
-      <stop offset="0.28" stop-color="#a52c52"/>
-      <stop offset="0.5"  stop-color="#7e1838"/>
-      <stop offset="0.62" stop-color="#8c1d40"/>
-      <stop offset="1"    stop-color="#571028"/>
-    </linearGradient>
-    <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0"   stop-color="#ffe79a"/>
-      <stop offset="0.5" stop-color="#ffc627"/>
-      <stop offset="1"   stop-color="#c89100"/>
-    </linearGradient>
-    <linearGradient id="stalkMetal" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#a52c52"/>
-      <stop offset="0.5" stop-color="#6f1732"/>
-      <stop offset="1" stop-color="#a52c52"/>
-    </linearGradient>
-  </defs>
-  <line x1="48" y1="19" x2="48" y2="8" stroke="#6f1732" stroke-width="7" stroke-linecap="round"/>
-  <line x1="48" y1="19" x2="48" y2="8" stroke="url(#stalkMetal)" stroke-width="3.5" stroke-linecap="round"/>
-  <circle cx="48" cy="6.5" r="5.5" fill="url(#goldMetal)" stroke="#6f1732" stroke-width="2"/>
-  <rect x="14" y="18" width="68" height="62" rx="16" ry="16" fill="url(#faceMetal)" stroke="#4a0d20" stroke-width="3"/>
-  <path d="M 22 26 Q 48 18 74 26 Q 48 33 22 26 Z" fill="#ffffff" opacity="0.18"/>
-      <path d="M 31 58 Q 48 80 65 58 Q 48 68 31 58 Z" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-  <g class="frame f1">
-      <ellipse cx="36" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="33" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="31.4" cy="46.2" r="1.5" fill="#ffffff"/>
-      <ellipse cx="60" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="57" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="55.4" cy="46.2" r="1.5" fill="#ffffff"/>
-  </g>
-  <g class="frame f2">
-      <ellipse cx="36" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="39" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="37.4" cy="46.2" r="1.5" fill="#ffffff"/>
-      <ellipse cx="60" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="63" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="61.4" cy="46.2" r="1.5" fill="#ffffff"/>
-  </g>
-  <g class="frame f3">
-      <path d="M 29 44 Q 36 52 43 44" fill="none" stroke="#faf7f2" stroke-width="3.5" stroke-linecap="round"/>
-      <path d="M 53 44 Q 60 52 67 44" fill="none" stroke="#faf7f2" stroke-width="3.5" stroke-linecap="round"/>
-  </g>
-  <g class="frame f4">
-      <ellipse cx="36" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="36" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="34.4" cy="46.2" r="1.5" fill="#ffffff"/>
-      <ellipse cx="60" cy="41" rx="7" ry="13" fill="#faf7f2" stroke="#4a0d20" stroke-width="2"/>
-      <circle cx="60" cy="48" r="4.6" fill="#1a1512"/>
-      <circle cx="58.4" cy="46.2" r="1.5" fill="#ffffff"/>
-  </g>
-</svg>
+        
  Robotics Systems Instructional Lab
       </a>
       <button id="menu-button" class="menu-button" aria-label="Menu" aria-expanded="false">
@@ -99,14 +37,16 @@
           <span class="menu-button-line"></span>
         </button>
         <ul class="nav-links" id="nav-links">
-          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#about">About</a></li>
           <li><a href="index.html#facilities">Facilities</a></li>
           <li><a href="courses.html">Courses</a></li>
-          <li><a href="labs.html">Labs</a></li>
+          <li><a href="labs.html" aria-current="page">Labs</a></li>
+          <li><a href="learning-library.html">Learning Library</a></li>
           <li><a href="people.html">People</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="partners.html">Partners</a></li>
           <li><a href="media.html">Media</a></li>
+          <li><a href="blog.html">Blog</a></li>
           <li><a href="alumni.html">Alumni</a></li>
           <li><a class="nav-cta" href="visit.html">Visit</a></li>
         </ul>
@@ -118,8 +58,10 @@
       <header class="page-header">
         <p class="section-eyebrow">Instructional labs</p>
         <h1 class="page-title">Instructional labs</h1>
-        <p class="page-lede">Complete, step-by-step laboratory guides written for RAS 545 - simulation, articulated robots, and industrial automation.</p>
+        <p class="page-lede">Guides and project briefs for robot simulation, articulated robots and industrial workcells. Available materials and planned guides are marked separately.</p>
       </header>
+<section class="card" aria-label="Learning Library"><p class="card-tag">Start learning</p><h2 class="card-title">Learning Library</h2><p class="card-text">Find an ordered path, setup requirements, available downloads and a clear distinction between simulation and physical-equipment work.</p><p class="card-link"><a href="learning-library.html">Start here and choose a track &rarr;</a></p></section>
+
         <h2 class="section-title" id="isaac-sim">Instructional labs in NVIDIA Isaac Sim</h2>
         <p class="section-text">
           A guided laboratory series in physics-based robot simulation, written
@@ -131,7 +73,7 @@
           <article class="card">
             <p class="card-tag">Lab 1</p>
             
-            <img class="card-photo" src="images/labs/isaac-first-steps.jpg" alt="A student wearing a VR headset at a simulation station in the lab"><h3 class="card-title">First steps in Isaac Sim</h3>
+            <img class="card-photo" src="assets/labs/isaac-first-steps.jpg" alt="A student wearing a VR headset at a simulation station in the lab"><h3 class="card-title">First steps in Isaac Sim</h3>
             <p class="card-text">Open Isaac Sim, build a small scene with lights and objects, and run a first physics simulation.</p>
             <p class="card-link"><a href="labs/isaac-sim-lab-1.html">Open Lab 1 &rarr;</a></p>
           </article>
@@ -139,7 +81,7 @@
           <article class="card">
             <p class="card-tag">Lab 2</p>
             
-            <img class="card-photo" src="images/labs/ur5e-control.jpg" alt="A student working at an automation workbench in the lab"><h3 class="card-title">UR5e joint and TCP control</h3>
+            <img class="card-photo" src="assets/labs/ur5e-control.jpg" alt="A student working at an automation workbench in the lab"><h3 class="card-title">UR5e joint and TCP control</h3>
             <p class="card-text">Control a six-joint UR5e arm with OmniGraph, GUI inverse kinematics, and Python.</p>
             <p class="card-link"><a href="labs/isaac-sim-lab-2.html">Open Lab 2 &rarr;</a></p>
           </article>
@@ -147,7 +89,7 @@
           <article class="card">
             <p class="card-tag">Lab 3</p>
             
-            <img class="card-photo" src="images/labs/turtlebot-ros2.jpg" alt="Two students working at a desktop robotics rig in the lab"><h3 class="card-title">TurtleBot 3 + ROS 2</h3>
+            <img class="card-photo" src="assets/labs/turtlebot-ros2.jpg" alt="Two students working at a desktop robotics rig in the lab"><h3 class="card-title">TurtleBot 3 + ROS 2</h3>
             <p class="card-text">Give a simulated TurtleBot 3 sensors, localize it, and enable autonomous navigation with Nav2.</p>
             <p class="card-link"><a href="labs/isaac-sim-lab-3.html">Open Lab 3 &rarr;</a></p>
           </article>
@@ -162,7 +104,7 @@
       <!-- The Dobot Magician Lite teaching series. -->
 
         <h2 class="section-title" id="articulated-robot">Articulated robot labs</h2>
-        <img class="section-photo" src="images/pages/lab-gripper-closeup.jpg" alt="Close-up of a student reaching toward a robot gripper on a lab bench">
+        <img class="section-photo" src="assets/labs/lab-gripper-closeup.jpg" alt="Close-up of a student reaching toward a robot gripper on a lab bench">
         <p class="photo-caption">Hands-on work with a robot gripper during a lab session.</p>
         <p class="section-text">
           A hands-on series on the Dobot Magician Lite desktop arm, written
@@ -174,7 +116,7 @@
           <article class="card">
             <p class="card-tag">Lab 1</p>
             
-            <img class="card-photo" src="images/labs/robot-drawing.jpg" alt="A student operating a small desktop robot arm in the lab"><h3 class="card-title">Robot operation and drawing</h3>
+            <img class="card-photo" src="assets/labs/robot-drawing.jpg" alt="A student operating a small desktop robot arm in the lab"><h3 class="card-title">Robot operation and drawing</h3>
             <p class="card-text">Move the arm safely in X, Y and Z, record its coordinates, and program it to draw letters with Blockly.</p>
             <p class="card-link"><a href="labs/articulated-robot-lab-1.html">Open Lab 1 &rarr;</a></p>
           </article>
@@ -182,7 +124,7 @@
           <article class="card">
             <p class="card-tag">Lab 2</p>
             
-            <img class="card-photo" src="images/labs/pick-and-place.jpg" alt="A yellow industrial robot arm inside a caged cell in the lab"><h3 class="card-title">Pick-and-place</h3>
+            <img class="card-photo" src="assets/labs/pick-and-place.jpg" alt="A yellow industrial robot arm inside a caged cell in the lab"><h3 class="card-title">Pick-and-place</h3>
             <p class="card-text">Pick and place objects with suction-cup and gripper end effectors, programmed in Python.</p>
             <p class="card-link"><a href="labs/articulated-robot-lab-2.html">Open Lab 2 &rarr;</a></p>
           </article>
@@ -190,7 +132,7 @@
           <article class="card">
             <p class="card-tag">Lab 3</p>
             
-            <img class="card-photo" src="images/labs/object-detection.jpg" alt="Close-up of an automation workcell conveyor and wiring in the lab"><h3 class="card-title">Object detection and sorting</h3>
+            <img class="card-photo" src="assets/labs/object-detection.jpg" alt="Close-up of an automation workcell conveyor and wiring in the lab"><h3 class="card-title">Object detection and sorting</h3>
             <p class="card-text">Detect, classify and sort objects with a camera, then palletize them with the robot.</p>
             <p class="card-link"><a href="labs/articulated-robot-lab-3.html">Open Lab 3 &rarr;</a></p>
           </article>
@@ -198,7 +140,7 @@
           <article class="card">
             <p class="card-tag">Lab 4</p>
             
-            <img class="card-photo" src="images/labs/kinematics.jpg" alt="Close-up of a yellow industrial robot arm in the lab"><h3 class="card-title">Forward and inverse kinematics</h3>
+            <img class="card-photo" src="assets/labs/kinematics-desk-robot.jpg" alt="A student writing notes at a desk beside a caged blue robot arm in the lab"><h3 class="card-title">Forward and inverse kinematics</h3>
             <p class="card-text">Work out the arm's forward and inverse kinematics and verify them on the real robot.</p>
             <p class="card-link"><a href="labs/articulated-robot-lab-4.html">Open Lab 4 &rarr;</a></p>
           </article>
@@ -207,8 +149,8 @@
       <!-- The PLC workcell series (guides still in preparation). -->
 
         <h2 class="section-title" id="industrial-automation">Industrial automation labs</h2>
-        <img class="section-photo" src="images/pages/lab-bench-work.jpg" alt="Two students working together at a lab bench with desktop devices">
-        <p class="photo-caption">Students working together at a lab bench.</p>
+        <img class="section-photo" src="assets/labs/automation-cells-students.jpg" alt="Two students working on a laptop in front of yellow-fenced industrial robot cells">
+        <p class="photo-caption">Students working at the industrial robot cells.</p>
         <p class="section-text">
           Six progressive laboratories covering industrial controllers, PLC
           programming, automated workcells, HMI and SCADA development,
@@ -219,7 +161,7 @@
           <article class="card card-placeholder">
             <p class="card-tag">Lab 1</p>
             
-            <img class="card-photo" src="images/labs/cell-setup.jpg" alt="A student wiring connections beneath an industrial robot arm in the lab"><h3 class="card-title">Cell power, safety, and network setup</h3>
+            <img class="card-photo" src="assets/labs/cell-setup.jpg" alt="A student wiring connections beneath an industrial robot arm in the lab"><h3 class="card-title">Cell power, safety, and network setup</h3>
             <p class="card-text">Build the workcell foundation: safe 24 VDC power, an E-stop input, an isolated Ethernet network, and a first Modbus TCP exchange with a Micro850 PLC.</p>
             <p class="card-note">Guide in preparation - check back soon.</p>
           </article>
@@ -227,7 +169,7 @@
           <article class="card card-placeholder">
             <p class="card-tag">Lab 2</p>
             
-            <img class="card-photo" src="images/labs/plc-programming.jpg" alt="A student working at a PLC training panel in the lab"><h3 class="card-title">PLC programming</h3>
+            <img class="card-photo" src="assets/labs/plc-programming.jpg" alt="A student working at a PLC training panel in the lab"><h3 class="card-title">PLC programming</h3>
             <p class="card-text">Develop, test, and troubleshoot PLC programs using Ladder Logic, Structured Text, timers, counters, interlocks, and reusable routines.</p>
             <p class="card-note">Guide in preparation - check back soon.</p>
           </article>
@@ -235,7 +177,7 @@
           <article class="card card-placeholder">
             <p class="card-tag">Lab 3</p>
             
-            <img class="card-photo" src="images/labs/conveyor-pneumatics.jpg" alt="Close-up of pneumatic tubing and automation hardware in the lab"><h3 class="card-title">Conveyor, sensors, and pneumatics</h3>
+            <img class="card-photo" src="assets/labs/conveyor-pneumatics.jpg" alt="Close-up of pneumatic tubing and automation hardware in the lab"><h3 class="card-title">Conveyor, sensors, and pneumatics</h3>
             <p class="card-text">Integrate a conveyor, industrial sensors, and pneumatic actuators into an interlocked automatic material-handling sequence.</p>
             <p class="card-note">Guide in preparation - check back soon.</p>
           </article>
@@ -243,7 +185,7 @@
           <article class="card card-placeholder">
             <p class="card-tag">Lab 4</p>
             
-            <img class="card-photo" src="images/labs/hmi-scada.jpg" alt="Students viewing a wall-mounted monitor in the lab"><h3 class="card-title">HMI and SCADA with Ignition</h3>
+            <img class="card-photo" src="assets/labs/hmi-scada.jpg" alt="Students viewing a wall-mounted monitor in the lab"><h3 class="card-title">HMI and SCADA with Ignition</h3>
             <p class="card-text">Build an operator interface for commanding, monitoring, alarming, and trending an automated workcell using Ignition and PLC data.</p>
             <p class="card-note">Guide in preparation - check back soon.</p>
           </article>
@@ -251,7 +193,7 @@
           <article class="card card-placeholder">
             <p class="card-tag">Lab 5</p>
             
-            <img class="card-photo" src="images/labs/cobot-plc-integration.jpg" alt="A student using a teach pendant at an automation workbench in the lab"><h3 class="card-title">Collaborative robot and PLC integration</h3>
+            <img class="card-photo" src="assets/labs/cobot-plc-integration.jpg" alt="A student using a teach pendant at an automation workbench in the lab"><h3 class="card-title">Collaborative robot and PLC integration</h3>
             <p class="card-text">Integrate a FANUC or Universal Robots platform with a PLC, exchange commands and status, and validate an interlocked workcell sequence.</p>
             <p class="card-note">Guide in preparation - check back soon.</p>
           </article>
@@ -259,20 +201,243 @@
           <article class="card card-placeholder">
             <p class="card-tag">Lab 6</p>
             
-            <img class="card-photo" src="images/labs/smart-factory.jpg" alt="An automation workcell with conveyor and control modules in the lab"><h3 class="card-title">Smart factory integration</h3>
+            <img class="card-photo" src="assets/labs/machine-tending-cell-students.jpg" alt="Two students working at a robotic machine-tending cell in the lab"><h3 class="card-title">Smart factory integration</h3>
             <p class="card-text">Connect the automated workcell to a smart-manufacturing data layer using MQTT, dashboards, production metrics, and a digital twin of system state.</p>
             <p class="card-note">Guide in preparation - check back soon.</p>
           </article>
         </div>
+
+      <!--
+        WAFER-CELL DIGITAL TWIN LABS
+        A short course of seven pages (introduction plus six labs) on the
+        live, read-only digital twin of the wafer-handling cell. Written
+        and supplied by Jatin Satyam (email, 2026-11-23) for the site;
+        each page carries its own author and source credits in its header.
+        Added Nov 23, 2026 at Praj's request. Section photo: Jatin's
+        supplied photo of the wafer cell at the bench laptop.
+      -->
+
+        <h2 class="section-title" id="digital-twin">Wafer-cell digital twin labs</h2>
+        <img class="section-photo" src="assets/labs/wafer-cell-at-laptop.jpg" alt="A graduate student watching the wafer-handling cell from the twin laptop in the lab">
+        <p class="photo-caption">The wafer-handling cell that the digital twin follows, seen from the twin laptop.</p>
+        <p class="section-text">
+          A short course on building and using a live, read-only digital twin
+          of the lab's two-robot wafer-handling cell: the twin only reads the
+          cell, never commands it. Written by Jatin Satyam; start with the
+          introduction, then Labs 1 to 6 in order.
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <p class="card-tag">Start here</p>
+            <img class="card-photo" src="assets/labs/digital-twin-lab-0/figures/intro_cell_overview.png" alt="Diagram of the wafer-handling cell: stations, robots and the path of one wafer"><h3 class="card-title">Introduction, safety and reference</h3>
+            <p class="card-text">The course overview, the cell, safety rules, network setup, and the reference appendices all six labs use.</p>
+            <p class="card-link"><a href="labs/digital-twin-lab-0.html">Open the introduction &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 1</p>
+            <img class="card-photo" src="assets/labs/digital-twin-lab-1/figures/lab1_lab2_01_rqt_graph.png" alt="ROS 2 node graph of the read-only bridge publishing both robots' joint states"><h3 class="card-title">Reading the Cell: The Read-Only Bridge</h3>
+            <p class="card-text">Stream both robots' joint data into ROS 2 through a read-only bridge, and prove that nothing is ever written to the cell.</p>
+            <p class="card-link"><a href="labs/digital-twin-lab-1.html">Open Lab 1 &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 2</p>
+            <img class="card-photo" src="assets/labs/digital-twin-lab-2/figures/lab2_lab3_01_isaac_live_2026-11-18.png" alt="The live Isaac Sim twin following the real cell during a normal cycle"><h3 class="card-title">Building the Live Digital Twin</h3>
+            <p class="card-text">Stand up the live twin in Isaac Sim and Gazebo, driven by the cell's own telemetry.</p>
+            <p class="card-link"><a href="labs/digital-twin-lab-2.html">Open Lab 2 &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 3</p>
+            <img class="card-photo" src="assets/labs/digital-twin-lab-3/figures/lab3_lab4_run1_contact_sheet.jpg" alt="Rendered frames of the wafer handling physics replay"><h3 class="card-title">Wafer Handling with Contact Physics</h3>
+            <p class="card-text">Replay a real run with contact physics and check how close a wafer comes to sliding on the fork.</p>
+            <p class="card-link"><a href="labs/digital-twin-lab-3.html">Open Lab 3 &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 4</p>
+            <img class="card-photo" src="assets/labs/digital-twin-lab-4/figures/lab4_samples_synthetic_vs_real.png" alt="Synthetic training images compared with real camera crops from the cell"><h3 class="card-title">Vision Trained in Simulation</h3>
+            <p class="card-text">Train the wafer-inspection model on synthetic renders only, then run it on the cell's real camera.</p>
+            <p class="card-link"><a href="labs/digital-twin-lab-4.html">Open Lab 4 &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 5</p>
+            <img class="card-photo" src="assets/labs/digital-twin-lab-5/figures/lab5_stall_plot.png" alt="Plot of the twin detecting an injected robot stall against warning and alarm thresholds"><h3 class="card-title">Fault Detection from Motion</h3>
+            <p class="card-text">Watch robot motion alone and catch stalls and faults the way the twin's monitor does.</p>
+            <p class="card-link"><a href="labs/digital-twin-lab-5.html">Open Lab 5 &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 6</p>
+            <img class="card-photo" src="assets/labs/digital-twin-lab-6/figures/lab6_lab6_gantt_before_after.png" alt="Cycle timeline of the real cell before and after the twin-guided change"><h3 class="card-title">Making the Real Cell Faster with the Twin</h3>
+            <p class="card-text">Use the twin to test a schedule change safely, then measure the shorter cycle on the real cell.</p>
+            <p class="card-link"><a href="labs/digital-twin-lab-6.html">Open Lab 6 &rarr;</a></p>
+          </article>
+        </div>
+
+      <!--
+        IIOT WORKCELL LABS
+        Six labs on the physical wafer-handling workcell itself: power and
+        network, both robots, conveyor and laser, the sequencer and vision,
+        and the SCADA dashboard. Written by Alonso Preciado Martinez and
+        sent to the lab by Dr. Sangram Redkar (email, 2026-11-23) to be
+        added here. Each page hosts the author's original PDF. Added
+        Nov 23, 2026 at Praj's request. These are the same cell the
+        digital-twin labs above observe.
+      -->
+
+        <h2 class="section-title" id="iiot-workcell">IIoT workcell labs</h2>
+        <p class="section-text">
+          Six labs on the physical wafer-handling workcell: build the power
+          and network foundation, teach both robots, integrate the conveyor
+          and laser station, run the full sequencer with vision, and operate
+          the cell from a SCADA dashboard. Written by Alonso Preciado
+          Martinez; each lab is the author's original guide as a PDF.
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <p class="card-tag">Lab 1</p>
+            <h3 class="card-title">Cell Power, Safety and Network</h3>
+            <p class="card-text">24 V power, an E-stop on the Micro850 PLC, and a first Modbus TCP exchange on the cell network.</p>
+            <p class="card-link"><a href="labs/iiot-workcell-lab-1.html">Open Lab 1 &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 2</p>
+            <h3 class="card-title">Dobot M1 Pro: Network, Teaching and Bridge</h3>
+            <p class="card-text">Teach the M1 Pro its points and bridge PLC job registers to wafer moves.</p>
+            <p class="card-link"><a href="labs/iiot-workcell-lab-2.html">Open Lab 2 &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 3</p>
+            <h3 class="card-title">myCobot Pro 600: Network, Vacuum and Bridge</h3>
+            <p class="card-text">PLC-switched vacuum, taught points, and rack placements through the same handshake.</p>
+            <p class="card-link"><a href="labs/iiot-workcell-lab-3.html">Open Lab 3 &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 4</p>
+            <h3 class="card-title">Conveyor, Sensors and Laser Station</h3>
+            <p class="card-text">Carrier homing and positioning, reed switches, and the laser gantry bridge.</p>
+            <p class="card-link"><a href="labs/iiot-workcell-lab-4.html">Open Lab 4 &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 5</p>
+            <h3 class="card-title">Sequencer and Vision</h3>
+            <p class="card-text">One PLC sequencer runs the whole cell, with the camera verdict and fault codes.</p>
+            <p class="card-link"><a href="labs/iiot-workcell-lab-5.html">Open Lab 5 &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Lab 6</p>
+            <h3 class="card-title">SCADA Dashboard and Data Logging</h3>
+            <p class="card-text">Operate the cell from an Ignition Perspective dashboard and log every run.</p>
+            <p class="card-link"><a href="labs/iiot-workcell-lab-6.html">Open Lab 6 &rarr;</a></p>
+          </article>
+        </div>
+
+      <!--
+        RAS 545 ASSESSMENTS
+        The two midterms and the final project of RAS 545: Robotics
+        Systems I. Each card opens the full brief on this site (in the
+        labs/ folder), imported from Sai Srinivas Tatwik Meesala's
+        course site, attachments included. Added Nov 9, 2026 at
+        Praj's request. The tic-tac-toe photo is the same one used
+        for the tic-tac-toe project card on projects.html - same
+        subject, intentional repeat.
+      -->
+
+        <h2 class="section-title" id="ras-545-assessments">RAS 545 assessments</h2>
+        <p class="section-text">
+          The two midterms and the final project of RAS 545: Robotics
+          Systems I, taught by Dr. Sangram Redkar. Each assessment
+          builds a complete robot system - perception, reasoning, and
+          physical motion - and each card opens the full brief, with
+          its downloadable materials.
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <p class="card-tag">Midterm 1</p>
+            <img class="card-photo" src="assets/labs/tic-tac-toe.jpg" alt="A student seated at a lab workbench with a small desktop robot arm and a wired control panel"><h3 class="card-title">Camera-assisted tic-tac-toe robot</h3>
+            <p class="card-text">Integrate robot drawing, camera-based board-state perception, game logic, and motion control to create a robotic tic-tac-toe opponent.</p>
+            <p class="card-link"><a href="labs/ras-545-midterm-1-tic-tac-toe.html">Open the midterm brief &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Midterm 2</p>
+            <img class="card-photo" src="assets/labs/lab-bench-work.jpg" alt="Students working with desktop robot arms and a laptop at a lab bench"><h3 class="card-title">Vision-guided 4 &times; 4 maze solving</h3>
+            <p class="card-text">Transform a camera image of a 4 &times; 4 maze into a collision-free path and command the robot end effector to trace the solution.</p>
+            <p class="card-link"><a href="labs/ras-545-midterm-2-maze-solving.html">Open the midterm brief &rarr;</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-tag">Final project</p>
+            <img class="card-photo" src="assets/labs/llm-dobot.jpg" alt="A student working with a small desktop robot arm and control hardware on a lab bench"><h3 class="card-title">Agentic Physical AI manipulation</h3>
+            <p class="card-text">Develop a manipulation system that interprets natural-language or spoken instructions through an LLM/VLM-based agent and executes context-aware physical tasks.</p>
+            <p class="card-link"><a href="labs/ras-545-final-project-physical-ai.html">Open the project brief &rarr;</a></p>
+          </article>
+        </div>
+        <h2 class="section-title" id="bittle">Bittle: basics to robot projects</h2>
+        <p class="section-text">A six-lab learning path by Prajval Arora: robot fundamentals, terminal control, URDF and Isaac Sim, task design, real-to-sim and sim-to-real, and reinforcement learning. Handstand is an advanced project case study, not the starting point.</p>
+        <p class="section-text">Begin with the mock exercises. Simulation and hardware steps have separate setup and validation checks; the linked lessons explain what each route needs.</p>
+        <p><a href="https://robox2020.github.io/bittle-cli/labs/">Open the Bittle course overview &rarr;</a> &middot; <a href="https://github.com/RoboX2020/bittle-cli">Code and project artifacts</a></p>
+        <div class="card-grid">
+          <article class="card"><p class="card-tag">Bittle / Lab 01</p><h3 class="card-title">Robot fundamentals and safe first commands</h3><p class="card-link"><a href="https://robox2020.github.io/bittle-cli/labs/Lab01_Initializing_and_Programming_Bittle.html">Open Lab 01 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Bittle / Lab 02</p><h3 class="card-title">Terminal control, protocols and motion sequences</h3><p class="card-link"><a href="https://robox2020.github.io/bittle-cli/labs/Lab02_OpenCat_CLI_and_Terminal_Control.html">Open Lab 02 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Bittle / Lab 03</p><h3 class="card-title">Import Bittle into Isaac Sim and validate the model</h3><p class="card-link"><a href="https://robox2020.github.io/bittle-cli/labs/Lab03_URDF_USD_and_Simulation_Setup.html">Open Lab 03 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Bittle / Lab 04</p><h3 class="card-title">Build tasks and connect the real robot to simulation</h3><p class="card-link"><a href="https://robox2020.github.io/bittle-cli/labs/Lab04_Real_to_Sim_and_Sim_to_Real.html">Open Lab 04 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Bittle / Lab 05</p><h3 class="card-title">Train and evaluate a locomotion policy</h3><p class="card-link"><a href="https://robox2020.github.io/bittle-cli/labs/Lab05_IsaacLab_Locomotion_RL.html">Open Lab 05 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Bittle / Lab 06</p><h3 class="card-title">Project studio: sim-to-real, with handstand as a case study</h3><p class="card-link"><a href="https://robox2020.github.io/bittle-cli/labs/Lab06_IsaacLab_Handstand_Max_DR.html">Open Lab 06 &rarr;</a></p></article>
+        </div>
+        <h2 class="section-title" id="tello">Tello Drone Lab</h2>
+        <p class="section-text">
+          An eight-module Python course for the Ryze Tello EDU drone by Prajval
+          Arora and Sai Srinivas Tatwik Meesala: connect over Wi-Fi, fly with
+          code, put a fleet on one network and fly it as a swarm, then add AI
+          vision. Every module has runnable starter code. Added 2026-12-03 at
+          Praj's ask; originally published at
+          <a href="https://tello.prajvalarora.com">tello.prajvalarora.com</a>.
+        </p>
+        <div class="card-grid">
+          <article class="card"><p class="card-tag">Course overview</p><h3 class="card-title">Tello Drone Lab</h3><p class="card-text">What the course is, the safety rules, the hardware list, downloads and credits. Start here.</p><p class="card-link"><a href="labs/tello-drone-lab.html">Open the course overview &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Module 1 &middot; Basics</p><h3 class="card-title">Meet the Tello EDU & connect to its hotspot</h3><p class="card-link"><a href="labs/tello-lab-module-1.html">Open Module 1 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Module 2 &middot; Basics</p><h3 class="card-title">Setup & your first flight program</h3><p class="card-link"><a href="labs/tello-lab-module-2.html">Open Module 2 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Module 3 &middot; Basics</p><h3 class="card-title">Flight moves & missions</h3><p class="card-link"><a href="labs/tello-lab-module-3.html">Open Module 3 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Module 4 &middot; Intermediate</p><h3 class="card-title">Put the drone on a shared Wi-Fi network</h3><p class="card-link"><a href="labs/tello-lab-module-4.html">Open Module 4 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Module 5 &middot; Intermediate</p><h3 class="card-title">Fly multiple drones</h3><p class="card-link"><a href="labs/tello-lab-module-5.html">Open Module 5 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Module 6 &middot; Intermediate</p><h3 class="card-title">Swarm coordination & mission-pad search</h3><p class="card-link"><a href="labs/tello-lab-module-6.html">Open Module 6 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Module 7 &middot; Advanced</p><h3 class="card-title">Camera & AI vision</h3><p class="card-link"><a href="labs/tello-lab-module-7.html">Open Module 7 &rarr;</a></p></article>
+          <article class="card"><p class="card-tag">Module 8 &middot; Capstone</p><h3 class="card-title">Advanced projects: swarm + AI vision</h3><p class="card-link"><a href="labs/tello-lab-module-8.html">Open Module 8 &rarr;</a></p></article>
+        </div>
+
+        <h2 class="section-title" id="more-projects">More projects</h2>
+        <div class="card-grid">
+          <article class="card">
+            <p class="card-tag">Baxter</p>
+            <h3 class="card-title">Baxter Teaching Labs</h3>
+            <p class="card-text">Eleven modules covering setup, robot state, arm control, vision, digital twins and teleoperation. Opens the published Baxter teaching edition.</p>
+            <p class="card-text">Physical work requires a functioning, reviewed emergency-stop system and qualified supervision. This teaching material is not hardware-safety certification.</p>
+            <p class="card-link"><a href="https://robox2020.github.io/baxter-py/">Open Baxter labs &rarr;</a></p>
+          </article>
+        </div>
     </div>
   </main>
+  <script src="js/section-nav.js"></script>
+
 
 <!--
     THE FOOTER: the small print at the bottom of every page.
     js/main.js writes the current year into the span with id="year".
   -->
   <footer class="footer">
-    <div class="footer-inner">
+    <div class="footer-inner"><div class="asu-footer-brand"><a href="https://engineering.asu.edu/" title="Ira A. Fulton Schools of Engineering at ASU"><img src="assets/shared/asu-fulton-endorsed-white.png" alt="Ira A. Fulton Schools of Engineering, Arizona State University" width="900" height="298"></a><p>Robotics Systems Instructional Lab &middot; School of Manufacturing Systems and Networks &middot; <a href="https://msn.engineering.asu.edu/">msn.engineering.asu.edu</a> &middot; <a href="https://www.asu.edu">asu.edu</a></p></div>
       <p>Robotics Systems Instructional Lab - Arizona State University</p>
       <p class="footer-small">School of Manufacturing Systems and Networks, Ira A. Fulton Schools of Engineering &middot; <span id="year">2026</span></p>
 <p class="footer-small">&copy; 2026 Robotics Systems Instructional Lab</p>
